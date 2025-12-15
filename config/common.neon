@@ -1,0 +1,25 @@
+# see https://doc.nette.org/en/configuring
+
+parameters:
+
+
+application:
+	errorPresenter:
+		4xx: Error:Error4xx
+		5xx: Error:Error5xx
+	mapping: App\Modules\*\*Presenter
+
+latte:
+	strictTypes: yes
+	strictParsing: yes
+
+
+assets:
+	mapping:
+		default:
+			path: assets
+
+di:
+	export:
+		parameters: no
+		tags: no

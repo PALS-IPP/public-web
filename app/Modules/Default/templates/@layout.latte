@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+
+    <title>{ifset title}{include title|stripHtml} | {/ifset}PALS</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
+    {asset 'main.js'}
+    {asset 'style.css'}
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+</head>
+
+<body>
+<div n:foreach="$flashes as $flash" n:class="flash, $flash->type">{$flash->message}</div>
+{block upperNav}{/block}
+
+<nav class="navbar navbar-expand-lg bg-info fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="{plink Home:default}">
+            <img src="{asset 'logo.jpg'}" alt="PALS" width="30" height="24">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="{plink Home:default}">Home</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                       aria-expanded="false">
+                        About
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="{plink About:default}">O PALSe</a></li>
+                        <li><a class="dropdown-item" href="{plink About:history}">Historie</a></li>
+                        <li><a class="dropdown-item" href="{plink About:pals}">PALS</a></li>
+                        <li><a class="dropdown-item" href="{plink About:target}">Target</a></li>
+                        <li><a class="dropdown-item" href="">TiSa</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="{plink Access:default}">Access</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<main>
+    {include content}
+</main>
+
+<footer class="footer bg-info py-3" >
+    <div class="container">
+        <div class="row">
+            <div class="col-6">
+            <span>
+                        <a href="http://www.ipp.cas.cz/" target="_blank" class="ipp-cz">IPP - Ústav fyziky plazmatu
+                            <!--<img alt="logo" src="https://www.pals.cas.cz/wp-content/themes/palswp/images/banner_1_cz.png" />--></a></span>
+            </div>
+            <div class="col-6">
+                <span><a href="http://www.fzu.cz/" target="_blank" class="fzu-cz">Fyzikální ústav
+                        <!--<img alt="logo" src="https://www.pals.cas.cz/wp-content/themes/palswp/images/banner_2.png" />--></a></span>
+
+            </div>
+        </div>
+        <div class="text-center">Created with &#9829 | &#169; {(new \DateTime())|date:'Y'}</div>
+    </div>
+</footer>
+</body>
+</html>

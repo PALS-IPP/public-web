@@ -1,0 +1,25 @@
+section:nth-child(even) {
+    background-color: #eef;
+
+}
+
+section {
+    clear: both;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+footer {
+    margin-top: 5rem;
+    clear: both;
+}
+
+main {
+    min-height: 100%;
+    padding-top: 5rem;
+}
+
+html, body {
+    font-style: normal;
+    height: 100%;
+}
