@@ -16,10 +16,31 @@ footer {
 
 main {
     min-height: 100%;
-    padding-top: 5rem;
+
+}
+.inner-content{
+    padding-top: 3rem;
 }
 
 html, body {
     font-style: normal;
     height: 100%;
 }
+h1{
+    color:  #03257E;
+    margin-bottom: 3rem;
+}
+h2{
+    color: #307FE2;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.bg-ipp-main{
+    background-color: #03257E;
+}
+
+.bg-ipp-secondary{
+    background-color: #307FE2;
+}
+

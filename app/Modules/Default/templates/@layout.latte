@@ -19,9 +19,10 @@
 
 <body>
 <div n:foreach="$flashes as $flash" n:class="flash, $flash->type">{$flash->message}</div>
+<main>
 {block upperNav}{/block}
 
-<nav class="navbar navbar-expand-lg bg-info fixed-top">
+<nav class="navbar navbar-expand-lg bg-ipp-main fixed-top navbar-dark">
     <div class="container">
         <a class="navbar-brand" href="{plink Home:default}">
             <img src="{asset 'logo.jpg'}" alt="PALS" width="30" height="24">
@@ -45,21 +46,22 @@
                     </a>
                     <ul class="dropdown-menu">
                         <li><a class="dropdown-item" href="{plink About:default}">O PALSe</a></li>
-                        <li><a class="dropdown-item" href="{plink About:history}">Historie</a></li>
-                        <li><a class="dropdown-item" href="{plink About:pals}">PALS</a></li>
-                        <li><a class="dropdown-item" href="{plink About:target}">Target</a></li>
-                        <li><a class="dropdown-item" href="">TiSa</a></li>
+                        <li><a class="dropdown-item" href="{plink History:default}">Historie</a></li>
+                        <li><a class="dropdown-item" href="{plink About:laser}">PALS</a></li>
+                        <li><a class="dropdown-item" href="{plink About:laser}">Target</a></li>
                     </ul>
                 </li>
                 <li class="nav-item">
                     <a class="nav-link" href="{plink Access:default}">Access</a>
                 </li>
+
             </ul>
         </div>
     </div>
 </nav>
-<main>
+    <div class="inner-content">
     {include content}
+    </div>
 </main>
 
 <footer class="footer bg-info py-3" >
