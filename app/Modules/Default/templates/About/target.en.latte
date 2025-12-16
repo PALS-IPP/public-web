@@ -1,0 +1,118 @@
+{block content}
+    <section>
+        <div class="container">
+            <h1>Interaction hall</h1>
+            <h2>Chambers</h2>
+            <div class="row">
+                <div class="col-8">
+                    <p>The PALS target area involves two target chambers. These chambers form an aggregate system but
+                        may be
+                        operated independently to accommodate two different experiments. Their conception features
+                        versatility
+                        for
+                        diverse laser-plasma interaction experiments.</p>
+
+
+                    <p>The
+                        master target chamber (on the right) consists of a&nbsp;spherical section 100&nbsp;cm in
+                        diameter,
+                        equipped
+                        with a&nbsp;hinged, 80&nbsp;cm diameter end cap that serves as the main entrance port. A&nbsp;pneumatic
+                        clamping mechanism is used to seal the system, allowing quick and unobstructed access to the
+                        chamber
+                        interior. Another entryway is provided by a&nbsp;50&nbsp;cm diameter port outfitted by a&nbsp;hinged
+                        door,
+                        located at the side opposite to the main beam insertion port. Fifteen circular ports of diameter
+                        ranging
+                        from 64 to 500&nbsp;mm are further available for diagnostic and alignment purposes.</p>
+                </div>
+                <div class="col-4">
+                    <div class="img-container-aside">
+                        <img
+                                title="Spherical and cylindrical interaction chamber"
+                                src="{asset 'int/1.jpg'}"
+                                alt=""
+                        />
+                    </div>
+                </div>
+            </div>
+
+            <p>The second target chamber (on the left) is a&nbsp;124&nbsp;cm long cylinder, 65&nbsp;cm in diameter.
+                Similarly to the master chamber, it is equipped with a&nbsp;hinged door using a&nbsp;pneumatic lock. It
+                may
+                be vacuum coupled to the master chamber or operated independently. When vacuum coupled, the separation
+                of
+                the targets can be adjusted to range from 95&nbsp;cm to about 5&nbsp;meters, using different lengths of
+                vacuum bellows and/or solid tubing. The distance rearrangement is eased by a&nbsp;guideway system
+                integrated
+                in the floor, in which the cylindrical chamber may be displaced. In addition to the beam entry and
+                vacuum
+                ports, there are 18&nbsp;smaller ports on this chamber available for diagnostic instrumentation.</p>
+            <div class="row">
+                <div class="col-4">
+                    <div class="img-container-aside">
+                        <a href="{asset 'int/2.gif'}">
+                            <img
+                                    title="Technical drawing of the interaction chambers"
+                                    src="{asset 'int/2.gif'}"
+                                    alt=""
+                            />
+                        </a>
+                    </div>
+                </div>
+                <div class="col-8">
+                    <p>Both the 290&nbsp;mm main beam and two 148&nbsp;mm
+                        auxiliary beams delivered by the PALS laser may be sent to either of the two chambers. The
+                        auxiliary beams
+                        may enter the chambers either in the horizontal plane or from above, at a&nbsp;nominal angle of
+                        25 to the horizontal. This layout allows creating illumination configurations appropriate to
+                        experiments
+                        using
+                        main
+                        and backlighter plasmas or overlapping line foci. The chamber geometry has been designed to
+                        allow
+                        also,
+                        through a&nbsp;future upgrade involving add-on segments, two-beam irradiation from opposite
+                        directions.</p>
+                    <p>In both chambers, all internal optics and target stage are mounted on a&nbsp;support frame which
+                        is directly bolted to the floor and mechanically decoupled from the chamber walls with a&nbsp;counterbalanced
+                        bellows system. This technique is used to ensure micrometer stability of the target mounts, by
+                        preventing their relative motion due to flexing of the chamber walls during pump down.</p>
+                    <p>The chambers and the target mechanical equipment were designed by Jean Claude Lagron and Miroslav
+                        Hudecek.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="container">
+            <h2>Artist rendition of the chambers</h2>
+            {var $ampls = [
+            '1'=>'Overall view of the PALS target chambers, with the main chamber on the right and auxiliary chamber on the left. The laser beams are represented in red colour. Not shown are the hinges of the  entrance vacuum  ports.',
+            '2'=>'The internal support frames of the chambers, mechanically isolated from the chambers’ walls by thin membrane bellows.',
+            '3'=>'Top view of the chambers. Represented are the points of focus in each chamber.',
+            '4'=> 'A view showing the arrangement of the internal support frame in both chambers.',
+            '5'=> 'A view with the auxiliary chamber in the forefront.',
+            '6'=>'A beam downstream view of the front face of the chambers.',
+            '7'=>'A lowered view of the chamber assembly.',
+            ]}
+            <div class="row">
+                {foreach $ampls as $key=> $filter}
+                    <div class="col">
+                        <a href="{asset 'gallery/int/' . $key . '.jpg'}">
+                            <img
+                                    class="img-thumbnail"
+                                    src="{asset 'gallery/int/' . $key . '.jpg'}"
+                                    alt=""
+                            />
+                        </a>
+                        <div>
+                            {$filter}
+                        </div>
+
+                    </div>
+                {/foreach}
+            </div>
+        </div>
+    </section>
+{/block}

@@ -31,7 +31,7 @@
                     <img
                             class="w-100"
                             title="PALS laser hall"
-                            src="https://www.pals.cas.cz/wp-content/uploads/2010/11/pa102p1.jpg"
+                            src="{asset 'laser/1.jpg'}"
                             alt=""
                     />
                 </div>
@@ -57,7 +57,7 @@
             <div class="text-center my-3">
                 <img class="w-50"
                      title="Photodissociation reaction of alkyl iodide"
-                     src="https://www.pals.cas.cz/wp-content/uploads/2010/11/pa221p1.gif"
+                     src="{asset 'laser/2.gif'}"
                      alt=""
                 />
             </div>
@@ -79,7 +79,7 @@
                 <img
                         class="w-100"
                         title="Transition diagram of an iodine atom"
-                        src="https://www.pals.cas.cz/wp-content/uploads/2010/11/pa221p2.gif"
+                        src="{asset 'laser/3.gif'}"
                         alt=""
                 />
             </div>
@@ -112,7 +112,7 @@
                 <img
                         class="w-100"
                         title="Emission spectrum for different buffer gas pressures"
-                        src="https://www.pals.cas.cz/wp-content/uploads/2010/11/pa221p3.gif"
+                        src="{asset 'laser/4.gif'}"
                         alt="Emission spectrum for different buffer gas pressures"/>
             </div>
             <p>Along with isopropyl C<sub>3</sub>F<sub>7</sub>I (labelled also
@@ -190,7 +190,8 @@
                 <img
                         class="w-100"
                         title="Scheme of the Pals laser system"
-                        src="https://www.pals.cas.cz/wp-content/uploads/2010/11/pa222p1-300x155.gif" alt="pals"
+                        src="{asset 'laser/5.gif'}"
+                        alt="pals"
                 /></div>
             <p>Asterix&nbsp;IV/PALS is a&nbsp;single-beam laser
                 system. It consists of an oscillator section that generates the initial pulse, followed by a&nbsp;succession
@@ -231,7 +232,7 @@
                 <img
                         class="w-100"
                         title="Amplification of the PALS laser pulse"
-                        src="https://www.pals.cas.cz/wp-content/uploads/2010/11/pa223p1.gif"
+                        src="{asset 'laser/6.gif'}"
                         alt=""
                 />
             </div>
@@ -259,7 +260,7 @@
                 <img
                         class="w-100"
                         title="Mode structure of the laser oscillator"
-                        src="https://www.pals.cas.cz/wp-content/uploads/2010/11/pa223p2.gif"
+                        src="{asset 'laser/7.gif'}"
                         alt=""
                 />
             </div>
@@ -291,7 +292,7 @@
                 <img
                         class="w-100"
                         title="Dr. J. Krása and the A5 amplifier"
-                        src="https://www.pals.cas.cz/wp-content/uploads/2010/11/pa224o2.jpg"
+                        src="{asset 'laser/8.jpg'}"
                         alt=""
                 />
             </div>
@@ -377,7 +378,7 @@
                 <img
                         class="w-100"
                         title="Cross-section of the iodine amplifier"
-                        src="https://www.pals.cas.cz/wp-content/uploads/2010/11/pa224o1.jpg"
+                        src="{asset 'laser/9.jpg'}"
                         alt=""
                 />
             </div>
@@ -418,7 +419,7 @@
                 <img
                         class="w-100"
                         title="Scheme of the iodine amplifier"
-                        src="https://www.pals.cas.cz/wp-content/uploads/2010/11/pa224s1.gif"
+                        src="{asset 'laser/10.gif'}"
                         alt=""
                 />
             </div>
@@ -446,64 +447,29 @@
     <section>
         <div class="container">
             <h2>Photos of the Asterix IV/PALS power amplifiers</h2>
+            {var $ampls = [
+            '1'=>'The output end of the first power amplifier A1. This amplifier is the only one in the laser chain, which is passed by the laser beam twice.',
+            '2'=>'The input end of the second power amplifier A2. The white tubes leading to the below room re-supply the laser medium after each shot.',
+            '3'=>'The output end of the third power amplifier A3. The four tubes at the head of the amplifier lead the gaseous nitrogen for cooling the flashlamps.',
+            '4'=> 'The input end of the fourth power amplifier A4. The black cables carry the high voltage from the capacitor banks (located in the underneath floor) to each of the six flashlamp sections.',
+            '5'=> 'A detailed view of the final, fifth, power amplifier A5. It is composed of eight sections each more than one meter long. The inner tube containing the working gas is pressurised to typically two to three atmospheres.',
+            ]}
             <div class="row">
-                <div class="col">
-                    <img
-                            class="img-thumbnail"
-                            title="A1 amplifier"
-                            src="https://www.pals.cas.cz/wp-content/uploads/2010/11/pa224t2-150x150.jpg"
-                            alt=""
-                    />
-                    <div>The output end of the first power amplifier A1. This amplifier is the only one in the laser
-                        chain, which is passed by the laser beam twice.
+                {foreach $ampls as $key=> $filter}
+                    <div class="col">
+                        <a href="{asset 'gallery/laser/' . $key . '.jpg'}">
+                            <img
+                                    class="img-thumbnail"
+                                    src="{asset 'gallery/laser/' . $key . '.jpg'}"
+                                    alt=""
+                            />
+                        </a>
+                        <div>
+                            {$filter}
+                        </div>
+
                     </div>
-                </div>
-                <div class="col">
-                    <img
-                            class="img-thumbnail"
-                            title="A2 amplifier"
-                            src="https://www.pals.cas.cz/wp-content/uploads/2010/11/pa224t3-150x150.jpg"
-                            alt=""
-                    />
-                    <div>The input end of the second power amplifier A2. The white tubes leading to the below room
-                        re-supply the laser medium after each shot.
-                    </div>
-                </div>
-                <div class="col">
-                    <img
-                            class="img-thumbnail"
-                            title="A3 amplifier"
-                            src="https://www.pals.cas.cz/wp-content/uploads/2010/11/pa224t4-150x150.jpg"
-                            alt=""
-                    />
-                    <div>
-                        The output end of the third power amplifier A3. The four tubes at the head of the amplifier lead
-                        the gaseous nitrogen for cooling the flashlamps.
-                    </div>
-                </div>
-                <div class="col">
-                    <img
-                            class="img-thumbnail"
-                            title="A4 amplifier"
-                            src="https://www.pals.cas.cz/wp-content/uploads/2010/11/pa224t5-150x150.jpg"
-                            alt=""
-                    />
-                    <div>The input end of the fourth power amplifier A4. The black cables carry the high voltage
-                        from the capacitor banks (located in the underneath floor) to each of the six flashlamp
-                        sections.
-                    </div>
-                </div>
-                <div class="col">
-                    <img
-                            class="img-thumbnail"
-                            title="A5 amplifier"
-                            src="https://www.pals.cas.cz/wp-content/uploads/2010/11/pa224t6-150x150.jpg"
-                            alt="" width="150" height="150">
-                    <div>A detailed view of the final, fifth, power amplifier A5. It is composed of eight sections each
-                        more than one meter long. The inner tube containing the working gas is pressurised to typically
-                        two to three atmospheres.
-                    </div>
-                </div>
+                {/foreach}
             </div>
         </div>
     </section>
@@ -515,15 +481,24 @@
                 <img
                         class="w-100"
                         title="Principle of a spatial telescope"
-                        src="https://www.pals.cas.cz/wp-content/uploads/2010/11/pa225s1.gif" alt=""/>
+                        src="{asset 'laser/11.gif'}"
+                        alt=""
+                />
             </div>
             <p>A&nbsp;spatial
                 filter is a&nbsp;telescope-like device consisting of two lenses that have a&nbsp;common focus, with a&nbsp;pinhole
                 located at the plane of this focus. The laser beam is focused by the first lens through the pinhole and
                 expands out again until it reaches the second lens which re-collimates it anew.</p>
-            <p><img decoding="async" loading="lazy" class="alignleft size-full wp-image-169" title="PALS spatial filter"
-                    src="https://www.pals.cas.cz/wp-content/uploads/2010/11/pa225t4.jpg" alt="" width="200"
-                    height="144">In the Asterix&nbsp;IV/PALS laser, in total six vacuum spatial filters are spaced along
+            <div class="w-25 float-end my-3 mx-3" style="clear: both">
+                <img
+                        class="w-100"
+                        title="PALS spatial filter"
+                        src="{asset 'laser/12.jpg'}"
+                        alt=""
+                />
+            </div>
+            <p>
+                In the Asterix&nbsp;IV/PALS laser, in total six vacuum spatial filters are spaced along
                 the amplifier chain. Five of them serve for an efficient coupling of the laser beam between adjacent
                 amplifiers, while the sixth, largest, spatial filter transports the beam between the output plane of the
                 last amplifier A5 and the frequency conversion DKDP crystals. All spatial filters employed in the
@@ -537,7 +512,9 @@
                 <img
                         class="w-100"
                         title="Spatial filter from a view of geometrical optics"
-                        src="https://www.pals.cas.cz/wp-content/uploads/2010/11/pa225s2.gif" alt=""/>
+                        src="{asset 'laser/13.gif'}"
+                        alt=""
+                />
             </div>
             <div><strong>1)</strong> Expansion of the laser beam to a&nbsp;larger diameter, to match the aperture of the
                 next amplifier.
@@ -609,74 +586,31 @@
     <section>
         <div class="container">
             <h2>Photos of the Asterix&nbsp;IV/PALS spatial filters</h2>
+            {var $filters = [
+            '1'=>'Spatial filter SF1, located between the oscillator section and the first power amplifier. The beam diameter is expanded from 8 to 22 mm.',
+            '2'=>'Spatial filter SF2, located between the first and the second power amplifiers. The beam diameter is expanded from 22 to 45 mm. On the left is the relay mirror sending the beam toward the following amplifier.',
+            '3'=>'Spatial filter SF3, located between the second and the third power amplifiers. The beam diameter is expanded from 45 to 90 mm.',
+            '4'=> 'Spatial filter SF4, located between the third and the fourth power amplifiers. The beam diameter is expanded from 90 to 148 mm.',
+            '5'=> 'Spatial filter SF5, located between the fourth and the last, fifth, power amplifiers. The beam diameter is expanded from 148 to 29 mm.',
+            '6'=> 'KLast spatial filter SF6 after the last, fifth amplifier, imaging is 1:1.',
+            ]}
+
             <div class="row">
-                <div class="col">
-                    <img
-                            class="img-thumbnail"
-                            title="SF1 spatial filter"
-                            src="https://www.pals.cas.cz/wp-content/uploads/2010/11/pa225p1-150x150.jpg"
-                            alt=""
-                    />
-                    <div>Spatial filter SF1, located between the oscillator section and the first power amplifier. The
-                        beam diameter is expanded from 8 to 22&nbsp;mm.
+                {foreach $filters as $key=> $filter}
+                    <div class="col">
+                        <a href="{asset 'gallery/filters/' . $key . '.jpg'}">
+                            <img
+                                    class="img-thumbnail"
+                                    src="{asset 'gallery/filters/' . $key . '.jpg'}"
+                                    alt=""
+                            />
+                        </a>
+                        <div>
+                            {$filter}
+                        </div>
+
                     </div>
-                </div>
-                <div class="col">
-                    <img
-                            class="img-thumbnail"
-                            title="SF2 spatial filter"
-                            src="https://www.pals.cas.cz/wp-content/uploads/2010/11/pa225p2-150x150.jpg"
-                            alt=""
-                    />
-                    <div>Spatial filter SF2, located between the first and the second power amplifiers. The beam
-                        diameter
-                        is expanded from 22 to 45&nbsp;mm. On the left is the relay mirror sending the beam toward the
-                        following amplifier.
-                    </div>
-                </div>
-                <div class="col">
-                    <img
-                            class="img-thumbnail"
-                            title="SF3 spatial filter"
-                            src="https://www.pals.cas.cz/wp-content/uploads/2010/11/pa225t3-150x145.jpg"
-                            alt=""
-                    />
-                    <div>Spatial filter SF3, located between the second and the third power amplifiers. The beam
-                        diameter
-                        is expanded from 45 to 90&nbsp;mm.
-                    </div>
-                </div>
-                <div class="col">
-                    <img
-                            class="img-thumbnail"
-                            title="SF4 spatial filter"
-                            src="https://www.pals.cas.cz/wp-content/uploads/2010/11/pa225p4-150x150.jpg"
-                            alt=""
-                    />
-                    <div>Spatial filter SF4, located between the third and the fourth power amplifiers. The beam
-                        diameter is expanded from 90 to 148&nbsp;mm.
-                    </div>
-                </div>
-                <div class="col">
-                    <img
-                            class="img-thumbnail"
-                            title="SF5 spatial filter"
-                            src="https://www.pals.cas.cz/wp-content/uploads/2010/11/pa225p5-150x150.jpg"
-                            alt=""
-                    />
-                    <div>Spatial filter SF5, located between the fourth and the last, fifth, power amplifiers. The beam
-                        diameter is expanded from 148 to 290&nbsp;mm.
-                    </div>
-                </div>
-                <div class="col">
-                    <img
-                            class="img-thumbnail"
-                            title="SF6 spatial filter"
-                            src="https://www.pals.cas.cz/wp-content/uploads/2010/11/pa225p6-150x150.jpg"
-                            alt=""
-                    />
-                    <div>Last spatial filter SF6 after the last, fifth amplifier, imaging is 1:1.</div>
-                </div>
+                {/foreach}
             </div>
         </div>
     </section>
@@ -755,7 +689,7 @@
                     <img
                             class="w-100"
                             title="PALS beam profile"
-                            src="https://www.pals.cas.cz/wp-content/uploads/2010/11/pa226_1_2_2.jpg"
+                            src="{asset 'laser/14.jpg'}"
                             alt=""
                     />
                 </div>

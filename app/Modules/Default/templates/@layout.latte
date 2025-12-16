@@ -1,3 +1,4 @@
+{varType string $lang}
 <!DOCTYPE html>
 <html>
 <head>
@@ -20,66 +21,76 @@
 <body>
 <div n:foreach="$flashes as $flash" n:class="flash, $flash->type">{$flash->message}</div>
 <main>
-{block upperNav}{/block}
+    {block upperNav}{/block}
 
-<nav class="navbar navbar-expand-lg bg-ipp-main fixed-top navbar-dark">
-    <div class="container">
-        <a class="navbar-brand" href="{plink Home:default}">
-            <img src="{asset 'logo.jpg'}" alt="PALS" width="30" height="24">
-        </a>
+    <nav class="navbar navbar-expand-lg bg-ipp-main fixed-top navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="{plink Home:default}">
+                <img src="{asset 'logo/logo.jpg'}" alt="PALS" width="30" height="24">
+            </a>
 
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
-                aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-
-                <li class="nav-item">
-                    <a class="nav-link active" aria-current="page" href="{plink Home:default}">Home</a>
-                </li>
-                <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
-                       aria-expanded="false">
-                        About
-                    </a>
-                    <ul class="dropdown-menu">
-                        <li><a class="dropdown-item" href="{plink About:default}">O PALSe</a></li>
-                        <li><a class="dropdown-item" href="{plink History:default}">Historie</a></li>
-                        <li><a class="dropdown-item" href="{plink About:laser}">PALS</a></li>
-                        <li><a class="dropdown-item" href="{plink About:laser}">Target</a></li>
-                    </ul>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="{plink Access:default}">Access</a>
-                </li>
-
-            </ul>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="{plink Home:default}">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                           aria-expanded="false">
+                            {$lang === 'cs'?'O PALSu':'About'}
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item"
+                                   href="{plink About:structure}">{$lang === 'cs'?'Struktura':'Structure'}</a></li>
+                            <li><a class="dropdown-item" href="{plink About:laser}">Laser</a></li>
+                            <li><a class="dropdown-item"
+                                   href="{plink About:target}">{$lang === 'cs'?'Interakce':'Target'}</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{plink Access:default}">{$lang === 'cs'?'Přístup':'Access'}</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{plink History:default}">{$lang === 'cs'?'Historie':'History'}</a>
+                    </li>
+                </ul>
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="{plink 'this' 'lang'=>$lang === 'cs'?'en':'cs'}">{$lang === 'cs'?'English':'Česky'}</a>
+                    </li>
+                </ul>
+            </div>
         </div>
-    </div>
-</nav>
+    </nav>
     <div class="inner-content">
-    {include content}
+        {include content}
     </div>
 </main>
-
-<footer class="footer bg-info py-3" >
+<footer class="footer bg-ipp-main py-3">
     <div class="container">
-        <div class="row">
-            <div class="col-6">
-            <span>
-                        <a href="http://www.ipp.cas.cz/" target="_blank" class="ipp-cz">IPP - Ústav fyziky plazmatu
-                            <!--<img alt="logo" src="https://www.pals.cas.cz/wp-content/themes/palswp/images/banner_1_cz.png" />--></a></span>
-            </div>
-            <div class="col-6">
-                <span><a href="http://www.fzu.cz/" target="_blank" class="fzu-cz">Fyzikální ústav
-                        <!--<img alt="logo" src="https://www.pals.cas.cz/wp-content/themes/palswp/images/banner_2.png" />--></a></span>
+        <div class="d-flex justify-content-evenly">
 
-            </div>
+            <a href="https://www.ipp.cas.cz/" target="_blank" class="col logo text-center">
+                <img src="{asset $lang === 'cs'?'logo/IPP-cs.png':'logo/IPP-en.png'}"
+                     class=""
+                     alt="IPP - Ústav fyziky plazmatu"/>
+            </a>
+
+            <a href="https://fzu.cz/" target="_blank" class="col logo text-center">
+                <img src="{asset $lang === 'cs'?'logo/FZU-cs.png':'logo/FZU-en.png'}" alt="Fyzikální ústav"/>
+            </a>
         </div>
-        <div class="text-center">Created with &#9829 | &#169; {(new \DateTime())|date:'Y'}</div>
+        <div class="text-center text-white">Created with &#9829 | &#169; {(new \DateTime())|date:'Y'} |
+            webmaster@pals.cas.cz
+        </div>
     </div>
 </footer>
+
 </body>
 </html>

@@ -20,4 +20,10 @@ abstract class BasePresenter extends Presenter
             $file,
         ];
     }
+
+    protected function beforeRender(): void
+    {
+        parent::beforeRender();
+        $this->template->lang = $this->lang;
+    }
 }
