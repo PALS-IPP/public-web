@@ -48,6 +48,14 @@ h2{
     margin-bottom: 1rem;
 }
 
+.text-ipp-main {
+    color: #03257E
+}
+
+.text-ipp-secondary {
+    color: #307FE2;
+}
+
 .bg-ipp-main{
     background-color: #03257E;
 }

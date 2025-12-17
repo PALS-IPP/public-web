@@ -11,11 +11,13 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
             integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
             crossorigin="anonymous"></script>
+    <link rel="icon" type="image/x-icon" href="{asset 'favicon.png'}">
     {asset 'main.js'}
     {asset 'style.css'}
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
 </head>
 
 <body>
@@ -26,7 +28,8 @@
     <nav class="navbar navbar-expand-lg bg-ipp-main fixed-top navbar-dark">
         <div class="container">
             <a class="navbar-brand" href="{plink Home:default}">
-                <img src="{asset 'logo/logo.jpg'}" alt="PALS" width="30" height="24">
+                <img src="{asset 'logo/logo2.png'}" alt="PALS" width="30" height="24">
+                <strong>PALS</strong> <small>laser facility</small>
             </a>
 
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
@@ -36,9 +39,6 @@
             </button>
             <div class="collapse navbar-collapse" id="navbarSupportedContent">
                 <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="{plink Home:default}">Home</a>
-                    </li>
                     <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
                            aria-expanded="false">
@@ -57,6 +57,9 @@
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="{plink History:default}">{$lang === 'cs'?'Historie':'History'}</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{plink Contact:default}">{$lang === 'cs'?'Kontakt':'Contact'}</a>
                     </li>
                 </ul>
                 <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
