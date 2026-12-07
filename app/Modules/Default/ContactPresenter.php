@@ -6,4 +6,5 @@ namespace App\Modules\Default;
 
 class ContactPresenter extends BasePresenter
 {
+
 }

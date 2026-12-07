@@ -6,9 +6,17 @@ namespace App\Modules\Default;
 
 use Nette\Application\Attributes\Persistent;
 use Nette\Application\UI\Presenter;
+use Nette\DI\Container;
 
 abstract class BasePresenter extends Presenter
 {
+    protected Container $container;
+
+    public function injectContext(Container $container): void
+    {
+        $this->container = $container;
+    }
+
     #[Persistent]
     public string $lang = 'cs';
 

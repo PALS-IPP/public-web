@@ -1,0 +1,14 @@
+{block content}
+    <section>
+        <div class="container">
+            <h1>Chemistry</h1>
+            <ul>
+            {foreach $files as $file}
+                <li>
+                    <a href="{asset 'chemistry/' . $file}" target="_blank">{$file}</a>
+                </li>
+            {/foreach}
+            </ul>
+        </div>
+    </section>
+{/block}
